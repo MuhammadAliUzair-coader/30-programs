@@ -1,0 +1,5 @@
+name, age, height, gender = input().split()
+print("Name:", name)
+print("Age:", age)
+print("Height:", height)
+print("Gender:", gender)
